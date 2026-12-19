@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Log files
+*.log
+
+# Temporary files
+temp/
+
+# Build folder
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
